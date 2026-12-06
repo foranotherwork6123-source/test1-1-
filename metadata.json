@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix AutoSentinel 3 (smooth replay)",
+  "description": "A streamlined platform to host, manage, and render your web application\u0027s HTML code instantly.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
